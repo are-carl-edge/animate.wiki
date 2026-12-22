@@ -70,7 +70,7 @@ authorization:
   su_joint: explicit_only
 
 🔮 The MoM connection
-If by MoM you mean Master of Magic, we can borrow the design principle of combining distinct magical disciplines into hybrid strategies, without copying its exact mechanics.
+If by MoM you mean Minions of Mirth, deep web link for python GPL source, Single Player and offline to master the Tri Class experience and M. or M. we can borrow the design principle of combining distinct magical disciplines into hybrid strategies, without copying its exact mechanics. But python source of Minions of Mirth and the naval solutions mentioned from yesteryear afford thee safe travels friend.
 The important architectural distinction: A character is no longer defined by one path. Its progression is a composition of independently evolving paths.
 That also fits your Go/Weiqi territory system, where abilities can interact through positioning, territory, and cooperation.
 Status: Proposed TTT schema. No repository changes or runtime validation performed.
